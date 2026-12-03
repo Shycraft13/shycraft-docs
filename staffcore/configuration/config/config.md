@@ -126,7 +126,9 @@ one-line messages appear: in chat (with their prefix), on the action bar (withou
 both. With EconomyCore installed, each player can also turn either one off for themselves
 in `/settings` ("Chat Messages", "Action Bar Messages"); without it only these two keys
 apply. Errors show in red on the action bar and as `ERROR » <text>` in chat. Longer output
-such as help pages, lists, `/checkban` and `/checkmute` always goes to chat. A message left
+such as help pages, lists, `/checkban` and `/checkmute` always goes to chat. Punishment
+results (ban, mute, kick, warn and their undo, freeze) and the notice the punished player
+gets also always go to chat, whatever the settings say, so staff can scroll back to them. A message left
 empty (`""`) in a messages file is not sent at all.
 
 ## Proxy edition

@@ -12,8 +12,9 @@ All chat + action-bar messages. Legacy colours (`&`) and hex colours
 One-line messages go to chat (with their prefix) and to the action bar (without
 it), errors in red, see
 [Chat and action bar messages](../config/config.md#chat-and-action-bar-messages).
-Multi-line output (`/history`, `/warns`, `/checkban`, `/checkmute`) and
-broadcasts go to chat only.
+Multi-line output (`/history`, `/warns`, `/checkban`, `/checkmute`),
+broadcasts, the result of every punishment and its undo, and every notice to the
+punished player go to chat only, whatever the settings say.
 
 ```yaml
 common:
