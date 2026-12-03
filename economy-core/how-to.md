@@ -110,6 +110,12 @@ Whether the **box itself** is sold along with its contents is each player's own
 choice in `/settings` under "Sell shulker boxes" (default on). With it off, the box
 is handed back empty instead of being sold. The contents always sell either way.
 
+The same toggle applies to the Order plugin: when a player delivers to an order
+from shulker boxes and a box ends up empty, it is sold at its worth price instead
+of coming back (a box without a sell price is removed). A box that still holds
+anything always comes back. With the toggle off, every box comes back. This needs
+EconomyCore 1.0.243 and Order 1.0.95 or newer.
+
 ## Choose where messages appear
 
 Every short message (a purchase, a payment, an error) shows in chat with its prefix
