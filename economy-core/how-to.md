@@ -137,6 +137,8 @@ Mythic Tools are temporary premium tools that expire after a set duration.
 
 Example: `/mythictool give Shycraft13 drill 7d` gives the `drill` tool for seven days. Tool ids: `treechopper`, `drill`, `multitool`, `sellaxe`, `shovel`, `bucket`, `firework`, `hastepotion`, `shardbooster`. Tool definitions live in `economy/mythictools/mythictool.yml`.
 
+With `TREECHOPPER.BREAK-LEAVES: true` (default), the treechopper also clears the leaves once the last log of the tree is down. All of them break at once and drop what leaves normally drop (saplings, sticks, apples). Only leaves that no other tree still holds up are removed, so a neighbouring tree keeps its leaves, and leaves placed by players always stay. Set it to `false` to let the leaves decay as usual.
+
 ## Let a mythic tool work in an excluded world
 
 Tools do nothing in the worlds listed under `EXCLUDED-WORLDS` in `economy/mythictools/config.yml`. To let one tool work there anyway, set `WORKS-IN-EXCLUDED-WORLDS: true` in that tool's block in `mythictool.yml`. The firework, the haste potion and the shard booster have it on by default. `/mythictool lockdown` still stops every tool.
