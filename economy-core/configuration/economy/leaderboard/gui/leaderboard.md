@@ -6,6 +6,23 @@ Location: `plugins/EconomyCore/economy/leaderboard/gui/leaderboard.yml`
 gui:
   title: "&8ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ %type%"
 
+types:
+  KILLS:
+    TITLE: "ᴋɪʟʟѕ"
+    LABEL: "Kills"
+  DEATHS:
+    TITLE: "ᴅᴇᴀᴛʜѕ"
+    LABEL: "Deaths"
+  PLAYTIME:
+    TITLE: "ᴘʟᴀʏᴛɪᴍᴇ"
+    LABEL: "Playtime"
+  BALANCE:
+    TITLE: "ʙᴀʟᴀɴᴄᴇ"
+    LABEL: "Balance"
+  SHARDS:
+    TITLE: "ѕʜᴀʀᴅѕ"
+    LABEL: "Shards"
+
 prev-page:
   SLOT: 45
   MATERIAL: ARROW
@@ -112,7 +129,7 @@ placeholder there would show the wrong person's numbers. Use the row's own keys 
 | `%position%` | `entry`, `refresh` | Rank number |
 | `%name%` | `entry` | Listed player's name |
 | `%value%` | `entry`, `refresh` | That player's value, formatted |
-| `%type%` | `entry`, `refresh`, `gui.title` | Category name, for example `Balance` |
+| `%type%` | `entry`, `refresh`, `gui.title` | Category name: `types.<TYPE>.TITLE` in `gui.title`, `types.<TYPE>.LABEL` in `entry` and `refresh` (for example `Balance`) |
 | `%color%` | `entry`, `refresh` | The category colour from `category.yml` |
 | `%query%` | `search-active` | The name currently being filtered for |
 

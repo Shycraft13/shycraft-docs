@@ -16,7 +16,7 @@
 - **Leaderboards**: balance, kills, bounties and playtime, all with clean menus.
 - **Shop, Sell, Worth**: configurable shop menus, item selling, worth lookup.
 - **Spawn, Tags, Stats, Settings**: quality-of-life systems every SMP eventually wants.
-- **Mythic Tools**: timed premium tools (treechopper, drill, multitool, sellaxe, shovel, bucket, firework) and potions (haste, shard booster) that self-destruct when their time runs out.
+- **Mythic Tools**: timed premium tools (treechopper, drill, mega drill, multitool, sellaxe, shovel, bucket, firework) and potions (haste, shard booster) that self-destruct when their time runs out.
 - **RTP Queue**: random-teleport 1v1 duels and mass rounds that drop the joined players at one random spot together.
 - **Combat tag**: blocks teleports and logging out during a fight, with admin tag / untag commands.
 

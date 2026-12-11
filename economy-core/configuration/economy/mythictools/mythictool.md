@@ -46,6 +46,30 @@ DRILL:
     - UNBREAKING:3
     - MENDING:1
 
+MEGA_DRILL:
+  PARTICLE:
+    NAME: FALLING_DUST
+    MATERIAL: PURPLE_CONCRETE_POWDER
+    AMOUNT: 10
+  DISABLED-BLOCKS:
+    - GRASS_BLOCK
+    - DIRT_PATH
+    - DIRT
+    - COARSE_DIRT
+    - SAND
+    - GRAVEL
+    - SPAWNER
+  FORTUNE-SILK-SWITCH: true
+  NAME: "&#00A4FC&lMYTHIC MEGA DRILL"
+  LORE:
+    - "&727 Blocks Per Break"
+    - "&8Self Destruct: %time%"
+  ENCHANTMENTS:
+    - EFFICIENCY:5
+    - FORTUNE:3
+    - UNBREAKING:3
+    - MENDING:1
+
 MULTITOOL:
   PARTICLE:
     NAME: FALLING_DUST
@@ -141,3 +165,5 @@ SHARDBOOSTER:
     - "&7x%multiplier% shards for &f%duration%"
     - "&8Self Destruct: %time%"
 ```
+
+`MEGA_DRILL` breaks a 3x3x3: the 3x3 of the drill on the mined layer plus the two layers behind it, going into the face you mine. It starts with the Fortune / Silk Touch switch on (sneak + right-click).
