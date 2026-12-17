@@ -2,9 +2,12 @@
 
 Location: `plugins/Duels/sounds.yml`
 
+Format `sound|volume|pitch`. Set an entry to `""` to play no sound. This includes the menu click (`click`) and the error sound (`error`).
+
 ```yaml
 sounds:
   click: "minecraft:block.cherry_wood_button.click_on|0.3|0.6"
+  error: "minecraft:entity.villager.no|1.0|0.9"
   join: "minecraft:block.note_block.pling|1.0|1.2"
   leave: "minecraft:block.note_block.bass|1.0|0.8"
   matched: "minecraft:entity.player.levelup|0.7|1.6"
