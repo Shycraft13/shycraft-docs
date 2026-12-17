@@ -58,18 +58,3 @@ For anti-freecam, install a freecam client mod as the normal account and try to 
 ## Debug a specific feature
 
 Enable the matching debug flag in [`config.yml`](configuration/config.md) (`debug-antixray`, `debug-antifreecam`, `debug-entityculling`, `debug-tileculling`, `debug-chunkprotect`) then `/rayguard reload`. Log lines are prefixed so you can `grep` for the feature you care about. Keep debug off on a live server; the logs are per-player and per state change and get noisy fast.
-
-## Free a machine binding after moving hosts
-
-Your license is bound to the machine it first checked in on. After a host or hardware change the plugin will refuse to start with a binding-limit error.
-
-- Self-service: run `/ipreset` on the [Shycraft Discord](https://discord.gg/MSzB5AxqRp). This frees every machine binding on your key.
-- Restart the server. It will re-bind to the new machine on startup.
-
-## Recover a lost license key
-
-Run `/mylicense` on the [Shycraft Discord](https://discord.gg/MSzB5AxqRp). Every key issued to your Discord account is listed with the full copyable key.
-
-## Set up a second server on the same license
-
-By default a license is bound to one machine. If you need more slots, open a **License Support** ticket on the Shycraft Discord and describe your setup. Your slot count can be raised.

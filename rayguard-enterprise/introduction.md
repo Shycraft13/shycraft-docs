@@ -19,7 +19,7 @@
 - **Server-side only.** No client mod, no resource pack. The plugin filters what the server sends to the client. Any vanilla client, any launcher, any mod loader on the client-side sees the filtered view.
 - **Per-world tuning.** Every module has its own world list. You can hide overworld ores but leave the nether alone, or the reverse.
 - **YAML-only customisation.** Every threshold, block list, per-world tier and reveal radius is in a config file. No recompile required.
-- **Zero-config first start.** The shipped defaults protect the overworld and the nether with sensible values. Drop the JAR in, paste your license key, restart, the server is protected.
+- **Zero-config first start.** The shipped defaults protect the overworld and the nether with sensible values. Drop the JAR in, start the server, it is protected.
 
 ## Version compatibility
 
@@ -29,6 +29,6 @@
 - **Required plugin**: PacketEvents (any recent release)
 - **Optional plugin**: LuckPerms (respected for the bypass permission)
 
-## Licensing
+## Pricing
 
-RayGuard Enterprise is a paid plugin sold on BuiltByBit. Each license is bound to your Minecraft server on first startup. See [Installation](installation.md) for how to paste your key and what happens when the key is valid, missing, or fails to check in. Keys are managed by the Shycraft Discord bot: run `/mylicense` on the Shycraft Discord to see your keys, `/ipreset` to free the machine binding after a hardware or host change. Both commands are documented on the [Shycraft Discord](https://discord.gg/MSzB5AxqRp).
+RayGuard Enterprise is free. There is no license key and no activation. Support is on the [Shycraft Discord](https://discord.gg/MSzB5AxqRp).

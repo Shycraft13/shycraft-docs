@@ -4,7 +4,7 @@ RayGuard Enterprise ships one main config plus one file per feature module.
 
 ```
 plugins/RayGuard-Enterprise/
-├── config.yml            main config (license, debug, threads)
+├── config.yml            main config (debug, threads)
 ├── antifreecam.yml       chunk-section hiding below max-hidden-y
 ├── fakeworld.yml         baked terrain for hidden sections
 ├── entityculling.yml     LOS-based entity hiding
@@ -23,7 +23,7 @@ plugins/RayGuard-Enterprise/
 ## Pages
 
 - Main
-  - [config.yml](config.md) license, debug flags, third-person camera, raytrace threads
+  - [config.yml](config.md) debug flags, third-person camera, raytrace threads
 - Anti-freecam & fake world
   - [antifreecam.yml](antifreecam.md)
   - [fakeworld.yml](fakeworld.md)
@@ -41,9 +41,8 @@ plugins/RayGuard-Enterprise/
 
 ## Reload semantics
 
-`/rayguard reload` re-reads every YAML in this folder and applies the new values without a restart. Two exceptions:
+`/rayguard reload` re-reads every YAML in this folder and applies the new values without a restart. One exception:
 
-- **License** is only checked at startup. Changing `license.key` requires a full server restart.
 - **`packs/default.rgpack`** is loaded at startup and after `/rayguard fake load`. Editing the pack file on disk without one of those actions has no effect.
 
 ## Auto-updating configs

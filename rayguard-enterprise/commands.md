@@ -6,7 +6,7 @@ RayGuard Enterprise registers a single command: `/rayguard`. Everything is a sub
 
 | Command | Permission | Description |
 | --- | --- | --- |
-| `/rayguard reload` | `rayguardenterprise.reload` | Re-read every YAML under `plugins/RayGuard-Enterprise/`. Modules pick up the new values without a restart. The license is not re-checked on reload; a license change requires a full server restart. |
+| `/rayguard reload` | `rayguardenterprise.reload` | Re-read every YAML under `plugins/RayGuard-Enterprise/`. Modules pick up the new values without a restart. |
 
 ## Fake world (developer mode)
 
