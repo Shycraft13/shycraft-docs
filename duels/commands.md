@@ -10,8 +10,6 @@ Require `duels.use` (granted to everyone by default).
 | `/duel <player>` | Challenge a player. They accept with the `[ACCEPT]` button in chat. Challenges are never ranked. |
 | `/duel draw` | Offer the opponent a draw (during a match). The offer stays open for a configurable time. |
 | `/duel leave` | Leave. During a fight this is a forfeit and asks for confirmation. After a win it sends you home early. |
-| `/duel stats [player]` | Show the rank and statistics of yourself or another player, also when they are offline. |
-| `/duel top [elo\|team\|wins\|kills\|streak]` | Show the top 10 of a list. Without an argument the rank list is shown. |
 | `/teamduel` | Open the team menu. |
 | `/teamduel 2v2` / `3v3` | Create a team of that size. You become the leader. |
 | `/teamduel invite <player>` | Invite a player to your team. |
@@ -21,7 +19,7 @@ Require `duels.use` (granted to everyone by default).
 
 Team duels can be turned off with `teams.enabled: false` in [config.yml](configuration/config.md).
 
-While `database.yml` works, the names `stats` and `top` cannot be used as player names in `/duel <player>`.
+Your rank and statistics are shown on the RANK item of the `/duel` menu. Leaderboards are available through [placeholders](placeholders.md#leaderboard).
 
 ## Admin commands
 

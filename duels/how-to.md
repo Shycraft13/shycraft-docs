@@ -83,7 +83,7 @@ If your server sits behind a proxy, make sure the proxy forwards the real player
 
 The tables or collections are created automatically. Existing statistics in SQLite are not moved over.
 
-If the database cannot be reached, Duels logs an error and keeps running without statistics: no ranked, no `/duel stats`, no `/duel top`.
+If the database cannot be reached, Duels logs an error and keeps running without statistics: no ranked, no RANK item in the menu, no placeholders.
 
 ## Show a leaderboard on a hologram
 

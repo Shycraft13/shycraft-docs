@@ -12,7 +12,7 @@ Duels is a 1v1 and team duel plugin. Players join a queue from a menu or challen
 - **Ender pearl rules.** Pearls bounce off the edge of the fight area, so nobody can pearl out of an arena or into one.
 - **Ranked ladder.** Fifteen ore ranks from Copper 1 to Emerald 3 with an Elo rating behind them, a separate ladder for team duels, placement games and rules against boosting.
 - **Statistics.** Wins, losses, draws, kills, deaths and streaks, stored in SQLite, MySQL / MariaDB or MongoDB.
-- **Top lists and placeholders.** `/duel top` in chat and `%duels_...%` placeholders for holograms, scoreboards and the tab list.
+- **Top lists and placeholders.** `%duels_...%` placeholders for holograms, scoreboards and the tab list.
 - **Own gear.** Everything a player carries goes into the duel. The loser drops their loot like in vanilla, and the winner has a configurable time to pick it up.
 - **Fully configurable.** Every text, sound and menu item is in a config file. See [Configuration](configuration/README.md).
 
