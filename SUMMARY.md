@@ -276,3 +276,21 @@
     * [world.yml](rayguard-enterprise/configuration/anti-xray/world.md)
     * [world_nether.yml](rayguard-enterprise/configuration/anti-xray/world_nether.md)
     * [world_the_end.yml](rayguard-enterprise/configuration/anti-xray/world_the_end.md)
+
+## duels
+
+* [Introduction](duels/introduction.md)
+* [Installation](duels/installation.md)
+* [Commands](duels/commands.md)
+* [Permissions](duels/permissions.md)
+* [Placeholders](duels/placeholders.md)
+* [How-to Guides](duels/how-to.md)
+* Configuration
+  * [Overview](duels/configuration/README.md)
+  * [config.yml](duels/configuration/config.md)
+  * [messages.yml](duels/configuration/messages.md)
+  * [sounds.yml](duels/configuration/sounds.md)
+  * [ranks.yml](duels/configuration/ranks.md)
+  * [database.yml](duels/configuration/database.md)
+  * gui
+    * [queue.yml](duels/configuration/gui/queue.md)
